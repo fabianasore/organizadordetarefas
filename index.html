@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interface To-Do</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Organizador de Tarefas</h1>
+</header>
+
+<main class="board">
+
+    <!-- A Fazer -->
+    <section class="column" data-column="todo">
+        <h2>A Fazer</h2>
+        <div class="task-input-container">
+            <input type="text" placeholder="Nova tarefa...">
+            <button>Adicionar</button>
+        </div>
+        <ul class="taskList"></ul>
+    </section>
+
+    <!-- Em Andamento -->
+    <section class="column" data-column="inProgress">
+        <h2>Em Andamento</h2>
+        <div class="task-input-container">
+            <input type="text" placeholder="Nova tarefa...">
+            <button>Adicionar</button>
+        </div>
+        <ul class="taskList"></ul>
+    </section>
+
+    <!-- Concluído -->
+    <section class="column" data-column="done">
+        <h2>Concluído</h2>
+        <div class="task-input-container">
+            <input type="text" placeholder="Nova tarefa...">
+            <button>Adicionar</button>
+        </div>
+        <ul class="taskList"></ul>
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
